@@ -1,5 +1,5 @@
-## hola tú
-Aprendiz de lenguajes de programación y machine learning aplicada a ing en ciencia de datos, buen nivel de inglés, excel, practicando SQL y mejorando en proyectos
+## Hola tú
+Aprendiz de Python y Machine learning aplicada en ciencia de datos, inglés avanzado, excel, practicando SQL y practicando en proyectos.
 
 <!--
 **tayjimenez47/tayjimenez47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
